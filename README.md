@@ -10,7 +10,6 @@ AI Developer | Software Developer | Technology Enthusiast
 ## 👨‍💻 About Me
 
 I'm a passionate AI and software developer with
-4 years of experience in technology and programming.
 
 My focus is on building intelligent, practical,
 and user-friendly software solutions.
